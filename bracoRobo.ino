@@ -3,7 +3,7 @@ int servoDireitapin = 17; // branco
 int servoEsquerdapin = 16; // laranja
 int servoGarrapin = 4; // vermelho
 
-int rapidez = 19;
+int rapidez = 25;
 
 void iniciaRobo() {
   servoB.attach(servoBasepin);
@@ -148,7 +148,7 @@ void executarCicloRobo() {
   bracoAtivo = true;
 
   moverBase(180);  // Vai no Estoque
-  controlarGarra(130);
+  controlarGarra(150);
   controlarDireita(82);
   controlarEsquerda(20); //avança
   controlarEsquerda(9);
@@ -188,11 +188,11 @@ void executarCicloRobo() {
 
   bracoAtivo = true;
 
-  moverBase(34);
+  moverBase(36);
   controlarGarra(150);
-  controlarEsquerda(49);
-  controlarDireita(150);
-  controlarGarra(90);       // Pega a caixa
+  controlarEsquerda(48);
+  controlarDireita(152);
+  controlarGarra(108);       // Pega a caixa
 
   controlarDireita(100);
   moverBase(0);     //gira até o caminhão
