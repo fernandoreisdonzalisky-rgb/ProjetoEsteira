@@ -7,4 +7,8 @@ integrantes : Fernando Reis Donzalisky; Nicollas Guidelli; Rafaella Almeida; Lua
 
 2. Possíveis melhorias:
 
-automatizar a chegada de caixas no estoque
+2.1 automatizar a chegada de caixas no estoque
+
+2.2 tornar possível a volta do processo normalmente após clicar o botão desliga e liga em seguida.
+
+ex: caso o robo esteje indo para o funil ele continue indo para o funil após desligar e ligar, ao invés de voltar para o estoque 
